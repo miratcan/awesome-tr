@@ -13,6 +13,7 @@
 - [barcode-scanner-emulator](https://github.com/ilyasozkurt/barcode-emulator-electron) - Fiziksel barkod cihazı olmadığı durumlar için barkod emülatörü
 - [flowscreen](https://github.com/hamzauguz/flowscreen) - Uygulamalardaki error, empty, maintenance gibi state’ler için hazır, özelleştirilebilir UI ekranları sunan modern bir React/Next.js kütüphanesi.
 - [Simpaper](https://github.com/enestanerr/Simpaper) - Değiştirilmeden kullanılan LibreOffice motorunu Electron arayüzüyle birleştiren, Windows 10/11 x64 için erken aşamadaki açık kaynak ofis projesi.
+- [equirect-check](https://github.com/prewalkco/equirect-check) - 360° panoramaların yüklemeden önce gerçek 2:1 equirectangular (ya da 1:1 üst-alt stereo) olup olmadığını tarayıcıda, Node.js'te ve komut satırında denetleyen araç.
 
 ### Web Uygulamaları
 
