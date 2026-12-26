@@ -39,6 +39,7 @@
 - [Ultra Mod](https://github.com/mertkayacs/ultramod) - Kullanım limitlerini gösteren HUD, her yanıtın altına eklenen özet satırı, `rm -rf` ve `git reset --hard` komutlarına karşı geri alma destekli koruma ve `.env` dosyalarına erişim engeli dahil on modu tek kurulumda toplayan, hiçbir ağ çağrısı yapmayan açık kaynak Claude Code eklentisi.
 - [postkitty](https://github.com/mertkayacs/postkitty) - Tek bir taslak, fotoğraf ya da videodan Instagram, TikTok, YouTube Shorts, X, LinkedIn, Threads, Bluesky ve Facebook için her platformun sınırlarına göre denetlenmiş, yüklemeye hazır dosyalar hazırlayan Hermes Agent eklentisi.
 - [Tholos](https://github.com/mertkayacs/tholos) - Zamanlanmış küçük yapay zeka ajanlarını kendi bilgisayarınızda ortak tablolar, notlar ve bir görev panosu üzerinde çalıştıran, her araç için izin, onay ve engelleme kuralları sunan açık kaynak çalışma alanı.
+- [AgentGate](https://github.com/eypkrky/AgentGate) - Yapay zekâ ajanlarının REST ve MCP üzerinden ilettiği araç çağrılarını çalıştırmadan önce denetleyen ve hassas işlemler için insan onayı isteyebilen açık kaynak ağ geçidi.
 
 ### Kütüphaneler & Şablonlar
 
